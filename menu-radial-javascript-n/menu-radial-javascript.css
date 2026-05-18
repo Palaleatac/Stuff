@@ -1,0 +1,226 @@
+:root{
+    /* =====< Menu (không phải dấu '+') >===== */
+        /* < position */
+            --RMJnM-position-top: 200px; /* Vị trí top */
+
+            --RMJnM-position-right: ; /* Vị trí right */
+
+            --RMJnM-position-bottom: ; /* Vị trí bottom */
+
+            --RMJnM-position-left: 100px; /* Vị trí left */
+
+
+        /* < style > */
+            --RMJnM-style-width-height: 500px; /* Kích thước VUÔNG của menu */
+
+            --RMJnM-style-border-width: 0; /* Độ dày viền */
+
+            --RMJnM-style-border-radius: 50%; /* Bo góc viền */
+
+            --RMJnM-style-border-color: black; /* Màu viền */
+
+            --RMJnM-style-border-type: solid; /* Kiểu viền */
+
+            --RMJnM-style-background-color: ; /* Màu nền */
+
+
+        /* < effect > */
+            --RMJnM-effect-hover-background-color: rgb(22, 180, 247); /* Màu nền sau khi rê chuột vào */
+
+
+        /* transform */
+            --RMJnM-transform-max-items-deg: 270deg; /* Độ mở góc lớn nhất khi các items bật ra */
+
+            --RMJnM-transform-items-quantity: 4; /* Số lượng items */
+
+
+
+    /* =====< Dấu + trong menu >===== */
+        /* style */
+            --RMJnIM-style-width-height: 100px; /* Kích thước VUÔNG */
+
+            --RMJnIM-style-font-size: 50px; /* Kích thước font */
+
+            --RMJnIM-style-background-color: ; /* Màu nền */
+
+            --RMJnIM-style-opacity: 0.5; /* Độ trong suốt */
+
+            --RMJnIM-style-border-width: 1px; /* Độ dày viền */
+
+            --RMJnIM-style-border-radius: 50%; /* Bo góc viền */
+
+            --RMJnIM-style-border-color: black; /* Màu viên */
+
+            --RMJnIM-style-border-type: solid; /* Kiểu viền */
+
+
+        /* effect */
+            --RMJnIM-effect-hover-background-color: cyan; /* Màu nền khi rê chuột */
+
+            --RMJnIM-effect-hover-cursor: pointer; /* Con trỏ khi rê chuột vào */
+
+            --RMJnIM-effect-hover-opacity: 1; /* Độ trong suốt khi rê chuột vào */
+
+            --RMJnIM-effect-hover-font-size: 50px; /* /kích thước font khi rê chuột vào */
+
+            --RMJnIM-effect-hover-text-color: white; /* Màu chữ khi rê chuột vào */
+
+            --RMJnIM-effect-click-background-color: cyan; /* Màu nền sau khi click */
+
+            --RMJnIM-effect-click-opacity: 1; /* Độ trong suốt sau khi click */
+
+            --RMJnIM-effect-click-border-width: 0; /* Độ dày nền sau khi click */
+
+            --RMJnIM-effect-click-border-radius: 50%; /* Bo tròn viền sau khi click */
+
+            --RMJnIM-effect-click-border-color: ; /* Màu viền sau khi click */
+
+            --RMJnIM-effect-click-border-type: ; /* Kiểu viền sau khi click */
+
+            --RMJnIM-effect-click-text-color: white; /* Màu chữ sau khi click */
+
+            --RMJnIM-effect-click-background-brightness: 20px; /* Độ 'sáng' sau khi click */
+
+
+        /* transform */
+            --RMJnIM-transform-rotate-deg: 675deg; /* Góc xoay sau khi click */
+
+            --RMJnIM-transform-duration: 1s; /* Thời gian animation */
+
+
+    /* =====< Các items trong menu >===== */
+        /* style */
+            --RMJnII-style-width-height: 100px; /* Kích thước VUÔNG */
+
+            --RMJnII-style-font-size: 50px; /* Kích thước font */
+
+            --RMJnII-style-background-color: ; /* Màu nền */
+
+            --RMJnII-style-opacity: 0; /* Độ trong suốt (nên để = 0 nếu muốn ẩn khi Màu nền = trong suốt) */
+
+            --RMJnII-style-border-width: 1; /* Độ dày viền */
+
+            --RMJnII-style-border-radius: 50%; /* Bo tròn góc viền */
+
+            --RMJnII-style-border-color: black; /* Màu viền */
+
+            --RMJnII-style-border-type: solid; /* Kiểu viền */
+
+
+        /*  effect */
+            --RMJnII-effect-hover-cursor: pointer; /* Con trỏ khi rê chuột vào */
+
+            --RMJnII-effect-hover-opacity: 1; /* Độ trong suốt khi rê chuột vào */
+
+            --RMJnII-effect-hover-font-size: 50px; /* Kích thước font khi rê chuột vào */
+
+            --RMJnII-effect-hover-text-color: white; /* Màu chữ khi rê chuột vào */
+
+            --RMJnII-effect-click-background-color: ; /* Màu nền sau khi click */
+
+            --RMJnII-effect-click-opacity: 1; /* Độ trong suốt sau khi click */
+
+            --RMJnII-effect-click-border-width: 1px; /* Độ dày viền sau khi click */
+
+            --RMJnII-effect-click-border-radius: 50%; /* Bo tròn viền sau khi click */
+
+            --RMJnII-effect-click-border-type: solid; /* Kiểu viền sau khi click */
+
+            --RMJnII-effect-click-text-color: white; /* Màu chữ sau khi click */
+
+            --RMJnII-effect-click-background-brightness: 20px; /* Độ 'sáng' sau khi click */
+
+
+        /*  transform */
+            --RMJnII-transform-duration: 1s; /* Thời gian animation */
+
+            --RMJnII-transform-horizonal-translate-distance: 100px; /* Khoảng cách di chuyển từ GỐC '+' */
+}
+
+/* <===========================================================================>
+    <======================<<<!!! DANGER ZONE !!!>>>==========================>
+   <===========================================================================> */
+#RMJnM{
+    position: relative !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    top: var(--RMJnM-position-top) !important;
+    right: var(--RMJnM-position-right) !important;
+    bottom: var(--RMJnM-position-bottom) !important;
+    left: var(--RMJnM-position-left) !important;
+    width: var(--RMJnM-style-width-height) !important;
+    height: var(--RMJnM-style-width-height) !important;
+    background: var(--RMJnM-style-background-color) !important;
+    border: var(--RMJnM-style-border-width) var(--RMJnM-style-border-type) var(--RMJnM-style-border-color) !important;
+    border-radius: var(--RMJnM-style-border-radius) !important;
+}
+#RMJnIM{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: var(--RMJnIM-style-width-height) !important;
+    height: var(--RMJnIM-style-width-height) !important;
+    background: var(--RMJnIM-style-background-color) !important;
+    border: var(--RMJnIM-style-border-width) var(--RMJnIM-style-border-type) var(--RMJnIM-style-border-color) !important;
+    border-radius: var(--RMJnIM-style-border-radius) !important;
+    z-index: 100 !important;
+    font-size: var(--RMJnIM-style-font-size) !important;
+    opacity: var(--RMJnIM-style-opacity) !important;
+    transition: var(--RMJnIM-transform-duration) !important;
+}
+#RMJnM>a{
+    position: absolute !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: var(--RMJnII-style-width-height) !important;    
+    height: var(--RMJnII-style-width-height) !important;
+    font-size: var(--RMJnII-style-font-size) !important;
+    /* background: var(--RMJnII-style-background-color) !important; */
+    border: var(--RMJnII-style-border-width) var(--RMJnII-style-border-type) var(--RMJnII-style-border-color) !important;
+    border-radius: var(--RMJnII-style-border-radius) !important;
+    opacity: var(--RMJnII-style-opacity) !important;
+    transition: var(--RMJnII-transform-duration) !important;
+    z-index: 99 !important;
+}
+#RMJnIM:hover{
+    border: 0 !important;
+    cursor: var(--RMJnIM-effect-hover-cursor) !important;
+    background: var(--RMJnIM-effect-hover-background-color) !important;
+    font-size: var(--RMJnIM-effect-hover-font-size) !important;
+    color: var(--RMJnIM-effect-hover-text-color) !important;
+    opacity: var(--RMJnIM-effect-hover-opacity) !important;
+    transition: var(--RMJnIM-transform-duration) !important;
+}
+#RMJnM.execute a{
+    transform: rotate(calc(var(--RMJnM-transform-max-items-deg) / (var(--RMJnM-transform-items-quantity) - 1) * var(--ON-RMJn-number))) translateX(calc(-1*var(--RMJnII-transform-horizonal-translate-distance))) !important;
+    opacity: var(--RMJnII-effect-click-opacity) !important;
+    background: var(--RMJnII-effect-click-background-color) !important;
+    border: var(--RMJnII-effect-click-border-width) var(--RMJnII-effect-click-border-type) var(--UC-RMJn-color) !important;
+    color: var(--UC-RMJn-color) !important;
+}
+#RMJnM.execute #RMJnIM{
+    border: 0 !important;
+    transform: rotate(var(--RMJnIM-transform-rotate-deg)) !important;
+    background: var(--RMJnIM-effect-click-background-color) !important;
+    opacity: var(--RMJnIM-effect-click-opacity) !important;
+    color: var(--RMJnIM-effect-click-text-color) !important;
+    box-shadow: 0 0 var(--RMJnIM-effect-click-background-brightness) var(--RMJnIM-effect--background-color) !important;
+}
+#RMJnM.execute a>ion-icon{
+    transform: rotate(calc(-1*var(--RMJnM-transform-max-items-deg) / (var(--RMJnM-transform-items-quantity) - 1) * var(--ON-RMJn-number))) !important;
+}
+
+#RMJnM>a:hover{
+    border: 0 !important;
+    cursor: var(--RMJnII-effect-hover-cursor) !important;    
+    background: var(--UC-RMJn-color) !important;
+    font-size: var(--RMJnII-effect-hover-font-size) !important;
+    color: var(--RMJnII-effect-hover-text-color) !important;
+    box-shadow: 0 0 var(--RMJnII-effect-click-background-brightness) var(--UC-RMJn-color) !important;
+    opacity: var(--RMJnII-effect-hover-opacity) !important;
+    transition: var(--RMJnII-transform-duration) !important;
+    
+}
+#RMJnM>a>ion-icon{transition: var(--RMJnII-transform-duration) !important;}
