@@ -1,0 +1,53 @@
+#G93 {
+  width: 1035px;
+  height: 512px;
+  position: relative;
+}
+#Task_management_card {
+  width: 848px;
+  height: 366px;
+  background-color: var(--back-button3);
+
+  border-radius: 10px 10px 0 0;
+  margin-left: 121px;
+  display: flex;
+}
+#site_bar {
+  width: 192px;
+  height: 131px;
+  margin-top: 18px;
+}
+#site_bar div {
+  height: 18px;
+  width: 144px;
+  gap: 25px;
+  margin-left: 16px;
+}
+#site_bar div:nth-last-of-type(2) {
+}
+#site_bar div img:nth-of-type(1) {
+  height: 9px;
+  width: 9px;
+}
+#site_bar div img:nth-of-type(2) {
+  height: 11px;
+  width: 13px;
+}
+#site_bar p {
+  margin:;
+}
+#G92 {
+  width: 641px;
+  height: 338px;
+  margin-top: 28px;
+  background-color: var(--back-button1);
+}
+#Card_TMC {
+  width: 216px;
+  height: 335px;
+  position: absolute;
+  top: 156px;
+  right: 767px;
+  background-color: var(--back-button1);
+  border-radius: 16px;
+}
